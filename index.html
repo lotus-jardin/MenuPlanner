@@ -277,6 +277,17 @@
       <a href="menus.html" class="nav-link-btn">お気に入りの献立 →</a>
     </section>
 
+    <section class="card" id="share-app-section">
+      <h2>このアプリを人に教える</h2>
+      <p class="section-note">下のURLを送ると、相手も同じアプリを使えます。相手が開いても、あなたのデータは見えません（データはそれぞれの端末に別々に保存されます）。</p>
+      <input type="text" id="app-url-input" class="ai-textarea app-url-input" readonly aria-label="このアプリのURL">
+      <div class="share-app-buttons">
+        <button type="button" id="copy-app-url-btn" class="primary-btn">URLをコピー</button>
+        <button type="button" id="share-app-btn" class="secondary-btn" hidden>LINEなどで送る</button>
+      </div>
+      <p id="share-app-status" class="copy-status" aria-live="polite"></p>
+    </section>
+
     <section class="card">
       <h2>データのバックアップ</h2>
       <p class="section-note">入力したデータはこの端末のブラウザだけに保存されています。端末を変えても、ここで書き出したファイルを新しい端末で取り込めば復元できます。夫婦で共有したい場合も、書き出したファイルを送って取り込んでもらってください。</p>
@@ -321,5 +332,6 @@
 <script src="js/onboarding.js"></script>
 <script src="js/tabs.js"></script>
 <script src="js/backup.js"></script>
+<script src="js/share-app.js"></script>
 </body>
 </html>

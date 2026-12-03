@@ -1143,3 +1143,20 @@ a.primary-btn.next-tab-btn {
   font-size: 0.75rem;
   color: #999;
 }
+
+/* ===== アプリのURLを教える ===== */
+.app-url-input {
+  color: #555;
+  background: #fafafa;
+}
+
+.share-app-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+/* hidden を付けた要素は、ボタンなどの display 指定より優先して必ず隠す */
+[hidden] {
+  display: none !important;
+}
